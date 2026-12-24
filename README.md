@@ -1,5 +1,7 @@
 # Tronergy TypeScript Library
 
+> **This package is for an older Tronergy API and is deprecated.** It calls `api.tronergy.io` and does not work with the current API at `apiv2.tronergy.io`, which has different endpoints and a different login. For new projects, run `npm install tronergy`. Source: [Tronergy/tronergy-packages](https://github.com/Tronergy/tronergy-packages). Documentation: [docs.tronergy.io](https://docs.tronergy.io/docs/sdks).
+
 [![fern shield](https://img.shields.io/badge/%F0%9F%8C%BF-Built%20with%20Fern-brightgreen)](https://buildwithfern.com?utm_source=github&utm_medium=github&utm_campaign=readme&utm_source=https%3A%2F%2Fgithub.com%2Fdeuxego%2Ftronergy-node-sdk)
 [![npm shield](https://img.shields.io/npm/v/tronergy-node-sdk)](https://www.npmjs.com/package/tronergy-node-sdk)
 
