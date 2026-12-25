@@ -2,7 +2,7 @@
     "name": "tronergy-node-sdk",
     "version": "0.0.34",
     "private": false,
-    "repository": "https://github.com/deuxego/tronergy-node-sdk",
+    "repository": "https://github.com/vladyslav-prytula/tronergy-node-sdk",
     "main": "./index.js",
     "types": "./index.d.ts",
     "scripts": {
