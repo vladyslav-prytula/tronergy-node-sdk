@@ -13,8 +13,8 @@ updates:
   - package-ecosystem: npm
     directory: /
     ignore:
-      # TypeScript 7 no longer knows moduleResolution "node" and baseUrl, and this package gets no new version.
-      - dependency-name: "typescript"
+      # The package is deprecated and gets no new version, so a new major version of a tool only breaks its tests.
+      - dependency-name: "*"
         update-types: ["version-update:semver-major"]
     schedule:
       interval: weekly
