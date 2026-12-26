@@ -85,7 +85,14 @@ async function main() {
             process.exit(1);
         }
 
+        // The script renames files, so it works only inside dist/.
+        const allowed = path.resolve(__dirname, "..", "dist");
         const targetPath = path.resolve(targetDir);
+        if (targetPath !== allowed && !targetPath.startsWith(allowed + path.sep)) {
+            console.error(`The directory must be ${allowed} or lie inside it`);
+            process.exit(1);
+        }
+
         const targetStats = await fs.stat(targetPath);
 
         if (!targetStats.isDirectory()) {
@@ -93,9 +100,9 @@ async function main() {
             process.exit(1);
         }
 
-        console.log(`Scanning directory: ${targetDir}`);
+        console.log(`Scanning directory: ${targetPath}`);
 
-        const files = await findFiles(targetDir);
+        const files = await findFiles(targetPath);
 
         if (files.length === 0) {
             console.log("No matching files found.");
