@@ -16,3 +16,5 @@ updates:
       interval: weekly
     # The package is deprecated and gets no new version. 0 turns off normal updates, requests for known security problems still come.
     open-pull-requests-limit: 0
+    cooldown:
+      default-days: 7
