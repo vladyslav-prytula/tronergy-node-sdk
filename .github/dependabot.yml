@@ -12,15 +12,7 @@ updates:
         patterns: ['*']
   - package-ecosystem: npm
     directory: /
-    ignore:
-      # The package is deprecated and gets no new version, so a new major version of a tool only breaks its tests.
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
     schedule:
       interval: weekly
-    open-pull-requests-limit: 2
-    cooldown:
-      default-days: 7
-    groups:
-      npm:
-        patterns: ['*']
+    # The package is deprecated and gets no new version. 0 turns off normal updates, requests for known security problems still come.
+    open-pull-requests-limit: 0
