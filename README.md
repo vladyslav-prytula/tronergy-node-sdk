@@ -2,20 +2,19 @@
 
 > **This package is for an older Tronergy API and is deprecated.** It calls `api.tronergy.io` and does not work with the current API at `apiv2.tronergy.io`, which has different endpoints and a different login. For new projects, run `npm install tronergy`. Source: [Tronergy/tronergy-packages](https://github.com/Tronergy/tronergy-packages). Documentation: [docs.tronergy.io](https://docs.tronergy.io/docs/sdks).
 
-[![fern shield](https://img.shields.io/badge/%F0%9F%8C%BF-Built%20with%20Fern-brightgreen)](https://buildwithfern.com?utm_source=github&utm_medium=github&utm_campaign=readme&utm_source=https%3A%2F%2Fgithub.com%2Fdeuxego%2Ftronergy-node-sdk)
-[![npm shield](https://img.shields.io/npm/v/tronergy-node-sdk)](https://www.npmjs.com/package/tronergy-node-sdk)
+[![ci](https://github.com/vladyslav-prytula/tronergy-node-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/vladyslav-prytula/tronergy-node-sdk/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/tronergy-node-sdk)](https://www.npmjs.com/package/tronergy-node-sdk) [![Built with Fern](https://img.shields.io/badge/Built%20with-Fern-brightgreen)](https://buildwithfern.com/)
 
 The Tronergy TypeScript library provides convenient access to the Tronergy API from TypeScript.
 
 ## Installation
 
 ```sh
-npm i -s tronergy-node-sdk
+npm install tronergy-node-sdk
 ```
 
 ## Reference
 
-A full reference for this library is available [here](./reference.md).
+Every call and every type is in the [reference](docs/reference.md). A complete program is in [examples/create-order.ts](examples/create-order.ts).
 
 ## Usage
 
@@ -33,7 +32,7 @@ await client.order.create({
 
 ## Request And Response Types
 
-The SDK exports all request and response types as TypeScript interfaces. Simply import them with the
+The SDK exports all request and response types as TypeScript interfaces. Import them with the
 following namespace:
 
 ```typescript
@@ -85,9 +84,9 @@ retry limit (default: 2).
 
 A request is deemed retriable when any of the following HTTP status codes is returned:
 
-- [408](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/408) (Timeout)
-- [429](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429) (Too Many Requests)
-- [5XX](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500) (Internal Server Errors)
+- [408](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/408) (Timeout)
+- [429](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429) (Too Many Requests)
+- [5XX](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/500) (Internal Server Errors)
 
 Use the `maxRetries` request option to configure this behavior.
 
@@ -133,7 +132,7 @@ runtimes:
 
 ### Customizing Fetch Client
 
-The SDK provides a way for your to customize the underlying HTTP client / Fetch function. If you're running in an
+The SDK provides a way for you to customize the underlying HTTP client / Fetch function. If you're running in an
 unsupported environment, this provides a way for you to break glass and ensure the SDK works.
 
 ```typescript
@@ -147,10 +146,8 @@ const client = new TronergyApiClient({
 
 ## Contributing
 
-While we value open-source contributions to this SDK, this library is generated programmatically.
-Additions made directly to this library would have to be moved over to our generation code,
-otherwise they would be overwritten upon the next generated release. Feel free to open a PR as
-a proof of concept, but know that we will not be able to merge it as-is. We suggest opening
-an issue first to discuss with us!
+This package is deprecated and takes no changes, see [CONTRIBUTING.md](CONTRIBUTING.md). Bugs and ideas for the current packages belong in [Tronergy/tronergy-packages](https://github.com/Tronergy/tronergy-packages/issues).
 
-On the other hand, contributions to the README are always very welcome!
+## License
+
+Deprecated, no license is given yet. Use the MIT package [`tronergy`](https://github.com/Tronergy/tronergy-packages).
