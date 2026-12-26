@@ -7,3 +7,10 @@ tests
 .prettierrc.yml
 tsconfig.json
 yarn.lock
+docs
+examples
+CHANGELOG.md
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+SECURITY.md
+.markdownlint.json

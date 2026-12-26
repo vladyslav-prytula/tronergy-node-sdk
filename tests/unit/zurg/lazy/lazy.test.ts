@@ -38,7 +38,7 @@ describe("lazy", () => {
     );
 
     // eslint-disable-next-line jest/expect-expect
-    it("self-referencial schema doesn't compile", () => {
+    it("self-referential schema doesn't compile", () => {
         () => {
             // @ts-expect-error
             const a = lazy(() => object({ foo: a }));
@@ -46,7 +46,7 @@ describe("lazy", () => {
     });
 
     // eslint-disable-next-line jest/expect-expect
-    it("self-referencial compiles with explicit type", () => {
+    it("self-referential compiles with explicit type", () => {
         () => {
             interface TreeNode {
                 children: TreeNode[];
